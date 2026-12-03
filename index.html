@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f1e8"><title>EduNest — Learn Without Limits</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="app">
+<header><a href="#" id="brandHome">📚 <b>Edu<span>Nest</span></b></a><button id="profileButton" type="button">✦</button></header>
+<main>
+<section class="page active" id="homePage">
+<div class="hero"><small>✦ WELCOME TO YOUR LEARNING SPACE</small><h1>Learn freely.<br><em>Dream bigger.</em></h1><p>Your favourite learning destinations, all together. Discover platforms and make every study session count.</p><button id="exploreButton" class="primary" type="button">Start exploring ↗</button></div>
+<label class="search"><span>⌕</span><input id="platformSearch" type="search" placeholder="Search learning platforms..."></label>
+<div class="feature"><small>THE EDUNEST EXPERIENCE</small><h2>One space.<br>Endless learning.</h2><p>Find your next learning destination and keep moving forward.</p></div>
+<section id="platformSection"><div class="heading"><div><small>YOUR STUDY DESTINATIONS</small><h2>Explore Platforms<span>.</span></h2></div><small id="platformCount">09 PLATFORMS</small></div>
+<div class="grid" id="platformGrid">
+<button class="platform-card" data-platform="pw" type="button"><i class="logo pw">PW</i><b>Pee Dablu</b><small>Online classes, learning and study resources.</small><label>📚 Online Classes　 🎯 Learning</label><strong>Explore PW ↗</strong></button>
+<button class="platform-card" data-platform="nt" type="button"><i class="logo nt">NT</i><b>NXT Toper</b><small>Discover your next learning destination.</small><label>🎓 Education　 📖 Learning</label><strong>Explore NT ↗</strong></button>
+<button class="platform-card" data-platform="unacademy" type="button"><i class="logo ua">UA</i><b>Unacademy</b><small>Lessons and learning resources.</small><label>📚 Classes　 🎯 Preparation</label><strong>Explore ↗</strong></button>
+<button class="platform-card" data-platform="vedantu" type="button"><i class="logo ved">V</i><b>Vedantu</b><small>Your online learning experience.</small><label>🎓 Learning　 ✏️ Study</label><strong>Explore ↗</strong></button>
+<button class="platform-card" data-platform="khan" type="button"><i class="logo khan">K</i><b>Khan Academy</b><small>Educational resources and lessons.</small><label>📖 Resources　 🌱 Learning</label><strong>Explore ↗</strong></button>
+<button class="platform-card" data-platform="doubtnut" type="button"><i class="logo doubt">D</i><b>Doubtnut</b><small>Study and doubt-solving resources.</small><label>💡 Doubts　 📚 Study</label><strong>Explore ↗</strong></button>
+<button class="platform-card" data-platform="adda" type="button"><i class="logo adda">A</i><b>Adda247</b><small>Learning and exam preparation.</small><label>🎯 Preparation　 📖 Learning</label><strong>Explore ↗</strong></button>
+<button class="platform-card" data-platform="ncert" type="button"><i class="logo ncert">N</i><b>NCERT</b><small>Textbooks and study resources.</small><label>📚 Textbooks　 ✏️ Resources</label><strong>Explore ↗</strong></button>
+<button class="platform-card" data-platform="more" type="button"><i class="logo more">+</i><b>More Platforms</b><small>More learning destinations coming soon.</small><label>✨ Discover　 🚀 Coming Soon</label><strong>Explore ↗</strong></button>
+</div></section>
+<div class="quote"><small>✦ A LITTLE REMINDER</small><h2>Your dreams deserve<br><em>your daily effort.</em></h2><p>One lesson at a time. One step closer every day.</p></div>
+<div class="promises"><h2>Learning should be <em>simple.</em></h2><article>🎓 <b>Learning Access</b><p>Discover learning destinations in one convenient place.</p></article><article>✦ <b>No Added Ads</b><p>No advertising banners added by EduNest.</p></article><article>▶ <b>Simple Experience</b><p>Convenient navigation for your learning journey.</p></article></div>
+<footer>📚 <b>Edu<span>Nest</span></b><p>Learn freely. Explore endlessly. Grow every day.</p><small>EduNest is an independent learning-access interface. Third-party platforms retain ownership of their content and services. External ads and performance depend on their providers.</small></footer>
+</section>
+<section class="page" id="savedPage"><div class="intro"><small>YOUR PERSONAL COLLECTION</small><h1>Saved <em>platforms.</em></h1><p>Your favourite learning destinations, ready whenever you are.</p></div><div id="savedList"></div><div id="emptySaved" class="empty"><h2>Your collection is waiting ♡</h2><p>Save a platform using the heart icon in its server list.</p></div></section>
+<section class="page" id="settingsPage"><div class="intro"><small>MAKE IT YOURS</small><h1>App <em>settings.</em></h1><p>Manage your EduNest experience.</p></div><div class="settings"><b>PREFERENCES</b><label>Appearance<select id="themeSelect"><option value="system">Automatic</option><option value="light">Light</option><option value="dark">Dark</option></select></label><label>App name <strong>EduNest</strong></label><label>Version <strong>1.0.1</strong></label></div><div class="about"><h2>EduNest.</h2><p>A thoughtful space for your learning journey.</p></div></section>
+</main>
+<nav class="bottom-nav"><button class="nav-item active" data-page="home" type="button">⌂<small>Home</small></button><button class="nav-item" data-page="saved" type="button">♡<small>Saved</small></button><button class="nav-item" data-page="settings" type="button">⚙<small>Settings</small></button></nav>
+</div>
+<div class="modal-overlay" id="serverModal" aria-hidden="true"><section class="sheet" role="dialog" aria-modal="true"><button id="closeModal" class="close" type="button">×</button><small>CHOOSE YOUR DESTINATION</small><h2 id="modalTitle">Choose a platform</h2><p>Select a server to continue.</p><div id="serverList"></div><small class="note">External websites are provided by their respective owners.</small></section></div>
+<script src="script.js"></script></body></html>
